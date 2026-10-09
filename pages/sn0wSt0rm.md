@@ -1036,7 +1036,7 @@ This sink is used to output messages to MQTT
 - `:tx` - the transactional configuration, check above to see how to configure it.
 - `:connects-to` - this specifies a vector of steps where the output of this step's execution is directed. Each step
   should be specified as a string.
-- `:type` - set to `sn0wst0rm-core.protocols.protocols.DatomicEnricher`
+- `:type` - set to `sn0wst0rm-core.protocols.protocols.MQTTSink`
 - `:poll-frequency` - the poll frequency for the source. How long should it wait to run the source function again;
   Needs `time-unit`
 - `:time-unit` - the time unit to be used (m, s, ms, us, ns);
